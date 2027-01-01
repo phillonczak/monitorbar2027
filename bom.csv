@@ -1,0 +1,21 @@
+Item,Designators,Package / Spec,Board,Qty,Unit Price (USD),Line Total (USD),Source / Notes
+Custom Light Bar PCB (98 x 22 mm),PCB1,2-layer 1.6 mm FR-4 (lightbar-gerbers.zip),light-bar,1,,,JLCPCB (5 pcs min order)
+Custom Desk Puck PCB (50 x 50 mm),PCB2,2-layer 1.6 mm FR-4 (desk-puck-gerbers.zip),desk-puck,1,,,JLCPCB (5 pcs min order)
+Seeed XIAO ESP32-C3,U1 / U2,Module (mounts on 1x07 2.54 mm headers),Both,2,,,Seeed Studio / DigiKey / Amazon
+1x07 Pin Header (2.54 mm),"J2, J3 (light-bar); J1, J2 (desk-puck)",THT 1x07 P2.54 mm vertical,Both,4,,,DigiKey / LCSC / Amazon
+1x04 Pin Header (2.54 mm),J4,THT 1x04 P2.54 mm vertical,light-bar,1,,,For BH1750 module
+BH1750 Ambient Light Sensor Module,MOD1,I2C GY-302 / BH1750 (addr 0x23),light-bar,1,,,Plugs into J4 (VCC GND SCL SDA)
+USB-C Receptacle (6-pin Power Only),J1,SMD GCT USB4125-xx-x-0190 6P horizontal,light-bar,1,,,5 V power input
+PTC Resettable Polyfuse (1.5 A),F1,SMD 1206 (3216 Metric),light-bar,1,,,Overcurrent protection
+SS34 Schottky Diode,D1,SMD SMA (DO-214AC),light-bar,1,,,Reverse-polarity protection
+SMBJ5.0A TVS Diode,D2,SMD SMB (DO-214AA),light-bar,1,,,5 V surge clamp
+Electrolytic Capacitor (100 uF),C2,SMD radial 6.3 x 5.4 mm (>=10 V),light-bar,1,,,Bulk +5V_LED decoupling
+Ceramic Capacitor (100 nF),C1,SMD 0805 (2012 Metric),light-bar,1,,,High-frequency decoupling
+AO3400 N-Channel MOSFET,"Q1, Q2",SMD SOT-23,light-bar,2,,,Low-side PWM (D0 warm / D1 cool)
+Warm-White SMD LED (2700K),D3-D10,SMD 0805 (2012 Metric),light-bar,8,,,Warm channel
+Cool-White SMD LED (6500K),D11-D18,SMD 0805 (2012 Metric),light-bar,8,,,Cool channel
+Resistor 100 Ohm,"R3, R5, R7-R22",SMD 0805 (2012 Metric),light-bar,18,,,2 gate + 16 LED series resistors
+Resistor 5.1 kOhm,"R1, R2",SMD 0805 (2012 Metric),light-bar,2,,,USB-C CC1 / CC2 pull-downs
+Resistor 10 kOhm,"R4, R6",SMD 0805 (2012 Metric),light-bar,2,,,MOSFET gate pull-downs to GND
+EC11 Rotary Encoder with Push Switch,SW1,THT vertical EC11E-Switch H20 mm,desk-puck,1,,,D2 (A) / D3 (B) / D6 (SW)
+3D-Printed Clamp + Puck Enclosure,ENCL,PLA / PETG (cad/monitor-light-bar.step),Both,1,,,Clamp + puck box + lid + 16 mm knob
