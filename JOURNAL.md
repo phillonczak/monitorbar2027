@@ -26,4 +26,11 @@ This part was pretty relaxing and it really helped with getting the visual and m
 <img width="1356" height="299" alt="Screenshot 2026-12-31 150231" src="https://github.com/user-attachments/assets/3e9eda1a-c638-4ca6-90ac-49d7a9a09807" />
 <img width="1163" height="561" alt="image" src="https://github.com/user-attachments/assets/add0ad2f-0188-4e70-b821-147dd57b2776" />
 
+# December 31, 2026- Firmware and Wrap Up (3.0 Hours)
+Really more of a learning experience, I'm not too good at coding but I pretty much experienced with it and was understanding what I needed to make. I first broke down the actual things I needed to do like starting the radio, reading the dial and button clicks, as well as updating the status based on that. I worked on this for around 3 hours with my friends who were more experienced teaching me and guiding me through the process. I made it in two subfolders, one for the light and one for the puck and downloaded their .ino sketches. A lot of this was also just me facinating at how incredibly cool it was like really think about it, the puck can just connect to the light and adjust it?? That's pretty sick if you ask me.
+
+<img width="940" height="814" alt="image" src="https://github.com/user-attachments/assets/ae1e0768-3d1d-423e-83b0-36246a59dff4" />
+
+This time also included wrapping up the BOM, all the files in the repo, and getting everything submitted. 
+##Total time spent:3h**
 
